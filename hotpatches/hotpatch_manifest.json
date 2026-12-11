@@ -1,0 +1,52 @@
+{
+  "patchVersion": "1.0.0-hp.54.0.16-examq",
+  "targetVersion": "1.0.0-release.54.0.10",
+  "publishedAt": "2026-12-11T18:15:46.547Z",
+  "active": true,
+  "description": "إصلاح حفظ أسئلة الاختبار المولد بالذكاء الاصطناعي داخل وثيقة الاختبار",
+  "totalSizeKb": "1945.3",
+  "files": [
+    {
+      "relativePath": "src/desktop_app.js",
+      "filename": "desktop_app.js",
+      "size": 1152341,
+      "sha256": "d44ffbe3475ff8c2d1e3adc1877bb383203617ca6cbd01088512e01beddba87a",
+      "url": "https://educenter-saas-860c5.web.app/hotpatches/desktop_app.js"
+    },
+    {
+      "relativePath": "src/center_desktop_services.js",
+      "filename": "center_desktop_services.js",
+      "size": 796286,
+      "sha256": "6518bbd905fe09404e0dc3d79fe49b1ab27c1b230cfb2f7d5b01c6eee80d7ac7",
+      "url": "https://educenter-saas-860c5.web.app/hotpatches/center_desktop_services.js"
+    },
+    {
+      "relativePath": "src/ai_source_extractor.js",
+      "filename": "ai_source_extractor.js",
+      "size": 5396,
+      "sha256": "77bf5e75da8cb0909b594c892706c09f1f5bc9737fbf6f04488be11e4f4b7162",
+      "url": "https://educenter-saas-860c5.web.app/hotpatches/ai_source_extractor.js"
+    },
+    {
+      "relativePath": "src/hotpatch_service.js",
+      "filename": "hotpatch_service.js",
+      "size": 17955,
+      "sha256": "fce83739b27345bb39d1e3630fd82ebb53f4b48a2fe5b4f6694de91aff982d4a",
+      "url": "https://educenter-saas-860c5.web.app/hotpatches/hotpatch_service.js"
+    },
+    {
+      "relativePath": "src/device_fingerprint.js",
+      "filename": "device_fingerprint.js",
+      "size": 3613,
+      "sha256": "ca43a1d8582256308f36c0fe1b903b62562b19819e87644c5b48e384121c35ce",
+      "url": "https://educenter-saas-860c5.web.app/hotpatches/device_fingerprint.js"
+    },
+    {
+      "relativePath": "src/content_upload_config.js",
+      "filename": "content_upload_config.js",
+      "size": 16407,
+      "sha256": "d883db98468cda3edc1623c30a1e982b9b76afd35b65721161547c131f4985dd",
+      "url": "https://educenter-saas-860c5.web.app/hotpatches/content_upload_config.js"
+    }
+  ]
+}
